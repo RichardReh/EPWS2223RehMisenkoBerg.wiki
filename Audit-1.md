@@ -1,6 +1,7 @@
 # geplante Deliverables für den ersten Audit:
 
 # 1. Domänenmodell
+![](https://github.com/RichardReh/EPWS2122RehMisenkoBerg/blob/main/Schaubilder/audit1/deskriptives-dom%C3%A4nenmodell.png?raw=true)
 
 # 2. Kraftfeldanalyse
 
