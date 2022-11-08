@@ -13,3 +13,5 @@
 -Alleinstellungsmerkmal(e)
 
 -Risiken
+
+-Projektplan für den 2. Audit
