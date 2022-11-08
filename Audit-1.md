@@ -29,6 +29,6 @@ Es gibt einige ähnliche Programme, die bereits das kollaborative Arbeiten ermö
 
 * Projektrisiken erfassen
 * Proof-of-Concept anhand der Projektrisiken textuell beschreiben
-* Auswahl für das PoCs begründen
+* Auswahl für die PoCs begründen
 * Recherche und Planung der zu verwendeten Komponenten
 
