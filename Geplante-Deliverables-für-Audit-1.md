@@ -2,6 +2,10 @@
 
 -Domänenmodell
 
+-Kraftfeldanalyse
+
+-Problemszenario
+
 -Zielhierarchie
 
 -Projektplan
