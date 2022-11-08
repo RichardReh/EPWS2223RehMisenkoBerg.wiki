@@ -1,7 +1,7 @@
 
 
 # 1. Domänenmodell
-![](https://github.com/RichardReh/EPWS2122RehMisenkoBerg/blob/main/Schaubilder/audit1/deskriptives-dom%C3%A4nenmodell.png?raw=true)
+![test](https://github.com/RichardReh/EPWS2122RehMisenkoBerg/blob/main/Schaubilder/audit1/deskriptives-dom%C3%A4nenmodell.png?raw=true)
 
 ![](https://github.com/RichardReh/EPWS2122RehMisenkoBerg/blob/main/Schaubilder/audit1/pr%C3%A4skriptives-dom%C3%A4nenmodell.png?raw=true)
 
