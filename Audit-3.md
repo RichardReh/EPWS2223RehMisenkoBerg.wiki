@@ -81,7 +81,8 @@ _Abb.1: Präskriptives Domänenmodell
 
 Deliverables für den 4. Audit
 
-* Darstellung der Implementierung der modellierten Konzepte anhand der Demonstration des funktionalen Prototypes
-* Codeinspektion des funktionalen Prototypes anhand des Repositories
-* Fazit und kritisch reflektiertes Prozessassessment des gesamten Projektes anhand der ursprünglichen Zielsetzung
-* Poster, das die darunter liegenden Fachkonzepte und Prozesse präsentiert
+* restliche PoCs verwirklichen und mit anderen verknüpfen
+* ein passendes und funktionales Frontend entwickeln
+* alle PoCs zu dem Main Prototype verbinden
+* das Poster für dieses Projekt erstellen​
+* kritische Reflektion über das Projekt aus der Sicht der Beteiligten​
