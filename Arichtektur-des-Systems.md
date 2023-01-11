@@ -1,0 +1,1 @@
+Allgemein soll eine Client-Server-Kommunikation über Websockets stattfinden. Dabei wird ein HTTP-Server 
