@@ -67,19 +67,10 @@ if (result.method === "join"){
 
 
 
-# 2. Iterierte Modellierungen und Modellierungsbegründungen
-
-Iterierte Modellierungen und Modellierungsbegründungen 
-(siehe fachperspektivenspezifische Anforderungen)
+# 2. Iterierte Artefakte aus den früheren Audits
 
 
-# 3. Modellierung der Anwendungslogik
-
-Modellierung der Anwendungslogik, 
-z. B. durch begründete Auswahl von Algorithmen und (Pseudo)code
-
-
-# 4. Projektplan
+# 3. Projektplan
 
 Deliverables für den 4. Audit
 
