@@ -74,8 +74,8 @@ if (result.method === "join"){
 _Abb.1: Deskriptives Domänenmodell
 
 ## 2.2  Präskriptives Domänenmodell
-
-
+![Iteriertes präskriptives Domänenmodell](https://github.com/RichardReh/EPWS2122RehMisenkoBerg/blob/main/Schaubilder/audit2/Pr%C3%A4skriptives%20Dom%C3%A4nenmodell-1.png)
+_Abb.1: Präskriptives Domänenmodell
 
 # 3. Projektplan
 
