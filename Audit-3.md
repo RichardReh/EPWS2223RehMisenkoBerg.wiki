@@ -1,12 +1,9 @@
-# 1. Erster vertikaler Prototype
 
-Erster vertikaler Rapid Prototype 
-(auch Inspektion im Code möglich)
+# 1. Durchgeführte Proof of Concept´s
 
+Für unseren dritten Audit haben wir einen einfachen Server implementiert, der die Erstellung von Sessions und den beitritt von Clients zu den Sessions über Websockets ermöglicht
 
-# 2. Durchgeführte PoCs
-
-## 2.1 Erstellen einer Sitzung
+## 1.1 Erstellen einer Sitzung
 
 ```javascript
        if (result.method === "create"){ 
@@ -30,7 +27,7 @@ Erster vertikaler Rapid Prototype
         }
 ```
 
-## 2.2 Beitreten einer bereits vorhandenen Sitzung
+## 1.2 Beitreten einer bereits vorhandenen Sitzung
 
 ```javascript
 if (result.method === "join"){ 
@@ -70,19 +67,19 @@ if (result.method === "join"){
 
 
 
-# 3. Iterierte Modellierungen und Modellierungsbegründungen
+# 2. Iterierte Modellierungen und Modellierungsbegründungen
 
 Iterierte Modellierungen und Modellierungsbegründungen 
 (siehe fachperspektivenspezifische Anforderungen)
 
 
-# 4. Modellierung der Anwendungslogik
+# 3. Modellierung der Anwendungslogik
 
 Modellierung der Anwendungslogik, 
 z. B. durch begründete Auswahl von Algorithmen und (Pseudo)code
 
 
-# 5. Projektplan
+# 4. Projektplan
 
 Deliverables für den 4. Audit
 
