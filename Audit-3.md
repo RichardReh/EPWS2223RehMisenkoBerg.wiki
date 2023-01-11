@@ -1,7 +1,7 @@
 
 # 1. Durchgeführte Proof of Concept´s
 
-Für unseren dritten Audit haben wir einen einfachen Server implementiert, der die Erstellung von Sessions und den beitritt von Clients zu den Sessions über Websockets ermöglicht.
+Für unseren dritten Audit haben wir einen einfachen Server implementiert, der die Erstellung von Sessions, mit einer eindeutigen Session-ID ermöglicht und den beitritt von Clients zu den erstellten Sessions über Websockets ermöglicht.
 
 ## 1.1 Erstellen einer Sitzung
 
