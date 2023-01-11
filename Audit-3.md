@@ -5,7 +5,69 @@ Erster vertikaler Rapid Prototype
 
 
 # 2. Durchgeführte PoCs
-Durchgeführte PoCs
+
+## 2.1 Erstellen einer Sitzung
+
+```javascript
+       if (result.method === "create"){ 
+            const clientId = result.clientId
+            const sessionId = guid()
+            sessions[sessionId] = {
+                "id": sessionId,
+                "clients": []
+            }
+
+            console.log("Neue Session ",sessions[sessionId]);
+
+            const payLoad = {
+                "method": "create",
+                "session": sessions[sessionId]
+            }
+
+            const connection = clients[clientId].connection
+            connection.send(JSON.stringify(payLoad))
+
+        }
+```
+
+## 2.2 Beitreten einer bereits vorhandenen Sitzung
+
+```javascript
+if (result.method === "join"){ 
+            const clientId = result.clientId
+            const sessionId = result.sessionId
+            const nutzername = result.nutzername
+            let session = null
+
+        
+            session = sessions[sessionId]
+
+            if (!sessions[sessionId]) {
+                const errorPayload = {
+                  "method": "error",
+                  "message": "Session does not exist"
+                }
+                clients[clientId].connection.send(JSON.stringify(errorPayload));
+              } else {
+                session.clients.push({
+                    "clientId" : clientId,
+                    "nutzername" : nutzername
+                })
+    
+                console.log(session)
+    
+                const payLoad = {
+                    "method" : "join",
+                    "session" : session
+                }
+    
+                session.clients.forEach(c => {
+                    clients[c.clientId].connection.send(JSON.stringify(payLoad))
+                });
+              }
+        }
+```
+
 
 
 # 3. Iterierte Modellierungen und Modellierungsbegründungen
