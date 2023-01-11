@@ -67,7 +67,14 @@ if (result.method === "join"){
 
 
 
-# 2. Iterierte Artefakte aus den früheren Audits
+# 2. Iterierte Domänenmodelle
+
+## 2.1 Deskriptives Domänenmodell
+![Iteriertes deskriptives Domänenmodell](https://github.com/RichardReh/EPWS2122RehMisenkoBerg/blob/main/Schaubilder/audit2/Deskriptives%20Dom%C3%A4nenmodell-1.png)
+_Abb.1: Deskriptives Domänenmodell
+
+## 2.2  Präskriptives Domänenmodell
+
 
 
 # 3. Projektplan
