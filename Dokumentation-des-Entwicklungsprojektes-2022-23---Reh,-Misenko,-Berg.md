@@ -1,1 +1,6 @@
-Hier kommt die Doku rein
+# Einleitung
+## Grundkonzept
+## Nutzungsproblem und Domäne
+## Entwicklungsziele
+
+# Architektur
