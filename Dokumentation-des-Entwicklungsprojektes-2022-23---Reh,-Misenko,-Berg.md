@@ -4,7 +4,7 @@ Dieses Projekt befasst sich mit Gruppenarbeiten sowie dem kollaborativem Arbeite
 In der folgenden Dokumentation werden wesentliche Aspekte dieses Projektes erläutert. Darunter fallen architekturelle Informationen über das System sowie Planungen, Konzepte und Modelle. 
 
 ## Grundkonzept
-
+----- Hier noch Grundkonzept
 ### Alleinstellungsmerkmal
 Dieses Projekt unterscheidet sich in ein paar wenigen Aspekten von Konkurrenten in diesem Feld.
 
@@ -12,6 +12,11 @@ Ein Aspekt wäre die unkomplizierte und schnelle Einrichtung des Arbeitsraumes o
 Andere Anbieter von Software in diesem Gebiet bestehen eher darauf, dass ihr Service erst nach einer Registrierung in dem System verwendbar wird. Darüber hinaus gibt es eine beachtende Menge an Anbieter, welche ähnliche Lösungen bieten. Wenn dann jeder in einer Gruppe ein anderes System verwendet, muss man sich vor der Registrierung noch auf eins einigen. Unser System erleichtert diese Entscheidung gerade für solche diverse Gruppen. Ohne Anmeldung, dem Herunterladen einer Software oder sogar ohne externe Datenkabel, Speichermedien und anderer Hardware kann die Gruppe schnell ihre Information betrachten. Das einzige was dafür gebraucht wird sind die Mitglieder selbst, ein browserfähiges Endgerät, eine Internetverbindung und Informationen und Artefakte, über welche die Gruppe diskutieren möchte.
 
 ## Nutzungsproblem und Domäne
+In dem Exposé wurden wesentlichen Punkte genannt. Dieses Projekt soll allgemein das kollaborative Arbeiten in Präsenz angenehmer machen. Wichtig hier ist die Information, dass dieses Projekt nicht andere Software ersetzen soll. Das Projekt soll lediglich als Hilfe dienen um Artefakte in Gruppensitzungen anzusehen und dieses mit Zeichenfunktionen zu kommentieren. Kurzgesagt soll das Diskutieren und Besprechen über Artefakte in Gruppen erleichtert werden.
+
+### Problemszenario
+Eine Gruppe von Studenten bewältigen eine Projektidee für ein Modul. Da sie alle in der Hochschule sind, möchten sie bevorzugt in Präsenz arbeiten. Dafür setzen sie sich in einem freien Raum, um diesen für ihre Gruppenarbeit zu verwenden. Die Gruppe besteht aus einer Anzahl an diversen Personen mit unterschiedlichen Fähigkeiten, Ideen und ihrer eigenen Arbeitsweise. Daher haben sie unterschiedliche Geräte, mit denen sie es gewohnt sind zu arbeiten. Sie unterteilen sich die jeweiligen Aufgaben und legen mit der Bearbeitung los. Jeder nutzt sein bevorzugtes Medium zum auffassen der gesammelten Informationen. Einer verwendet ein Word-Dokument auf seinem Laptop, der andere besitzt kein Programm und schreibt seine recherchierten Informationen in einen Text Editor und sammelt einige passende Grafiken dazu, und ein anderer wiederum benutzt zwar ein mobiles Endgerät zur Recherche, schreibt seine Informationen aber zusammengefasst in sein College-Block. Irgendwann sind sie nun alle mit ihrem zugewiesenem Teil fertig und haben eine Reihe an Dokumenten und Artefakten, welche zwar alle zur Sache beitragen, aber insgesamt zusammen schwer überblickbar sind. Da jeder ein andere Medium verwendet hat, muss einer nun alle Informationen wieder auf ein Medium zusammenfassen, damit alle Informationen auch für alle gleich überblickbar und zugänglich sind. Dies ist ein enormer Aufwand, welcher leider nicht weg zu denken ist, vor allem wenn man nicht immer nur digitale Medien verwendet, und man somit die Informationen nicht kopieren kann. Insgesamt hat die Gruppe mehr Aufwand und Zeit noch dafür investiert, als es eigentlich insgesamt für die gesamte Gruppenarbeit geplant war.
+
 ## Entwicklungsziele
 ## Projektrisiken
 ## Projektplan und Modelle
