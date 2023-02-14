@@ -27,6 +27,7 @@ Eine Gruppe von Studenten bewältigen eine Projektidee für ein Modul. Da sie al
 # Architektur des Systems
 ## Recherche der Systemkomponenten
 ## Bibliotheken und Frameworks
+## verwendete Daten
 ## Interaktion und Kommunikation
 ### Unterstützung von Endgeräten
 
