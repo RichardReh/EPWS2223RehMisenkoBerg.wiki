@@ -18,6 +18,28 @@ In dem Exposé wurden wesentlichen Punkte genannt. Dieses Projekt soll allgemein
 Eine Gruppe von Studenten bewältigen eine Projektidee für ein Modul. Da sie alle in der Hochschule sind, möchten sie bevorzugt in Präsenz arbeiten. Dafür setzen sie sich in einem freien Raum, um diesen für ihre Gruppenarbeit zu verwenden. Die Gruppe besteht aus einer Anzahl an diversen Personen mit unterschiedlichen Fähigkeiten, Ideen und ihrer eigenen Arbeitsweise. Daher haben sie unterschiedliche Geräte, mit denen sie es gewohnt sind zu arbeiten. Sie unterteilen sich die jeweiligen Aufgaben und legen mit der Bearbeitung los. Jeder nutzt sein bevorzugtes Medium zum auffassen der gesammelten Informationen. Einer verwendet ein Word-Dokument auf seinem Laptop, der andere besitzt kein Programm und schreibt seine recherchierten Informationen in einen Text Editor und sammelt einige passende Grafiken dazu, und ein anderer wiederum benutzt zwar ein mobiles Endgerät zur Recherche, schreibt seine Informationen aber zusammengefasst in sein College-Block. Irgendwann sind sie nun alle mit ihrem zugewiesenem Teil fertig und haben eine Reihe an Dokumenten und Artefakten, welche zwar alle zur Sache beitragen, aber insgesamt zusammen schwer überblickbar sind. Da jeder ein andere Medium verwendet hat, muss einer nun alle Informationen wieder auf ein Medium zusammenfassen, damit alle Informationen auch für alle gleich überblickbar und zugänglich sind. Dies ist ein enormer Aufwand, welcher leider nicht weg zu denken ist, vor allem wenn man nicht immer nur digitale Medien verwendet, und man somit die Informationen nicht kopieren kann. Insgesamt hat die Gruppe mehr Aufwand und Zeit noch dafür investiert, als es eigentlich insgesamt für die gesamte Gruppenarbeit geplant war.
 
 ## Entwicklungsziele
+Um die genauen Ziele dieses Projektes zu definieren, wurde eine Zielhierarchie erstellt. Darin wurden Strategische, Taktische und Operative Ziele aufgelistet. 
+
+Strategische Ziele:
+
+1. Kollaboratives Arbeiten für Menschen ermöglichen.
+2. Erleichterter Austausch von Information.
+3. Privatsphäre für Menschen innerhalb einer kollaborativen Arbeit schaffen.
+
+Taktische Ziele:
+
+1. Erstellung eines Open-spaces für eine gemeinsame Sitzung.
+2. Anbieten eines Werkzeuges für das anmerken von Informationen.
+3. Teilen von Elementen nur innerhalb der gemeinsamen Sitzung.
+
+Operative Ziele:
+
+1. Webserver (mit HTTP-Protokoll) ermöglicht die Kommunikation in einer Sitzung.
+1.1 Synchrone Kommunikation zwischen Clients und Webserver.
+2. Hochladen und Anzeigen von Elementen unter den Clients. --> Dadurch Austausch von Informationen.
+3. Mittels eines Werkzeuges sollten die geteilten Elemente bearbeitet / ergänzt werden und die ergänzten Informationen sollen für alle Clients live angezeigt werden.
+4. Kurzspeicherung der Informationen auf dem Servercache.
+
 ## Projektrisiken
 ## Projektplan und Modelle
 ### Domänenmodelle
