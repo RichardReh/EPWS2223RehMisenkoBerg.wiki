@@ -41,6 +41,18 @@ Operative Ziele:
 4. Kurzspeicherung der Informationen auf dem Servercache.
 
 ## Projektrisiken
+In dem Prozess dieses Projekt zu verwirklichen, wurden mit der Zeit immer mehr Projektrisiken erkannt. Aus diesen Risiken werden im weiteren Verlauf Proof of Concepts erstellt. Diese werden später als kleine Prototypen gebaut und getestet.
+
+* Das System soll mit Sitzungen arbeiten. Die Benutzer müssen sich in virtuellen Räumen anhand von einem Code wiederfinden. Ohne der Funktion einer Sitzung scheitert das ganze Projekt, das es ein essentieller Teil ist. Diese Sitzungen sind die Basis des funktionalen Systems.
+
+* Das System müsste auch eine Funktion bieten um diese Sitzungen zu erstellen. Die Benutzer müssten über das System eigene virtuelle Räume erstellen können. Ohne das Erstellen einer Sitzung scheitern weitere Funktionen, wodurch das Projekt scheitern könnte.
+
+* Nach der Erstellung einer Sitzung, muss man dieser auch beitreten können. Das Beitreten einer Sitzung ist auch ein essentieller Teil dieses Projektes. 
+
+* Das Grundkonzept ist es Informationen zu teilen. Vorübergehend sollten Bilder (JPEGs/PNGs) geteilt werden. In der Zukunft dieses Systems muss diese Funktion ausgebaut werden. 
+
+* In dem System sollte man auch die Bilder mit Informationen bestücken. Dies sollte durch einen virtuellen Stift möglich sein
+
 ## Projektplan und Modelle
 ### Domänenmodelle
 ### Kraftfeldanalyse
