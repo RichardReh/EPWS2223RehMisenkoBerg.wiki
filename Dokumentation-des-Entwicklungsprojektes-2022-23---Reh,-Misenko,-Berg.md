@@ -35,10 +35,10 @@ Taktische Ziele:
 Operative Ziele:
 
 1. Webserver (mit HTTP-Protokoll) ermöglicht die Kommunikation in einer Sitzung.
-1,1. Synchrone Kommunikation zwischen Clients und Webserver.
-2. Hochladen und Anzeigen von Elementen unter den Clients. --> Dadurch Austausch von Informationen.
-3. Mittels eines Werkzeuges sollten die geteilten Elemente bearbeitet / ergänzt werden und die ergänzten Informationen sollen für alle Clients live angezeigt werden.
-4. Kurzspeicherung der Informationen auf dem Servercache.
+2. Synchrone Kommunikation zwischen Clients und Webserver.
+3. Hochladen und Anzeigen von Elementen unter den Clients. --> Dadurch Austausch von Informationen.
+4. Mittels eines Werkzeuges sollten die geteilten Elemente bearbeitet / ergänzt werden und die ergänzten Informationen sollen für alle Clients live angezeigt werden.
+5. Kurzspeicherung der Informationen auf dem Servercache.
 
 ## Projektrisiken
 In dem Prozess dieses Projekt zu verwirklichen, wurden mit der Zeit immer mehr Projektrisiken erkannt. Aus diesen Risiken werden im weiteren Verlauf Proof of Concepts erstellt. Diese werden später als kleine Prototypen gebaut und getestet.
