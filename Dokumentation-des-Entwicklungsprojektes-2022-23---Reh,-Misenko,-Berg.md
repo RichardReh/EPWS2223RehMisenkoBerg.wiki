@@ -38,6 +38,10 @@ Eine Gruppe von Studenten bewältigen eine Projektidee für ein Modul. Da sie al
 
 # Proof of Concepts
 
+# Wichtige Informationen
+## Entscheidungen
+## Probleme in der Entwicklung
+## Theoretische Zukunft des Projektes
 
 # Evaluation
 
