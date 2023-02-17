@@ -72,16 +72,24 @@ Die Clients sind vom Aufbau her folgendermaßen zu verstehen:
 Jeder Client erhält vom Server eine Client-ID. Diese erhält jeder Client sofort nachdem der Client in einem Browserfenster geöffnet wurde, da diese sofort eine Websocket-Verbindung mit dem Server eingehen und daraufhin das erste Event auslösen, welches zum Erhalten der eigenen Client-ID führt.
 Die Websocket-Verbindung zum Server wird ebenfalls gespeichert und kann (programmatisch) auch referenziert werden. Nachdem ein Client einer Sitzung beigetreten ist, speichert dieser auch die zugehörige Sitzungs-ID, da diese gebraucht wird um entsprechend Daten nur an alle Clients (über den Server) zu senden, die sich ebenfalls in derselben Sitzung befinden. Wenn ein Bild in der Sitzung hochgeladen wird, speichern alle Clients das Bild bei sich im Cache ab, um wiederum das unbearbeitete Bild referenzieren zu können (für das Abrufen Bildes vor allen Änderungen, die damit gemacht werden können).
 Außerdem hat jeder Client auch sein eigenes Wiederherstellungsarray, welches jedes mal Bildinformationen speichert mit dem jeweils veränderten Schritt durch das Annotieren mit einem Stift, unabhängig davon welcher Client etwas am Bild verändert hat. Durch dieses Array lassen sich Schritte rückgängig machen, so lange bis die Schritte wieder zurück zum Originalbild führen.
-
-Die Daten, die zwischen den Client(s) und dem Server versendet werden, sind allesamt zusammengefasste ,,Payloads" im JSON-Format. Darin befindet sich immer ein Methodenname (als String), welcher das konkrete Event kennzeichnet und die für die Methode benötigten Daten (können von jedem Datentyp sein, egal ob Integer, String, Arrays oder wie in unserem Fall auch ganze Bilder).
  
 
 ## Recherche der Systemkomponenten
 ## Bibliotheken und Frameworks
 
+Als Bibliotheken bzw. Frameworks wurden das Node.JS verwendet um darüber mittels der Express-Libary einen Endpunkt für das öffnen eines Clients im Web zu ermöglichen und ausgelagerte Dateien wie das CSS für das Frontend und Javascript für die Anwendungslogik des Clients mit zu senden, sobald der Client im Browser geöffnet wird. Dazu wurde ein Websocket npm-Package benutzt, dank welchem sich ein Websocket-Server aufsetzen lässt, der wiederum Verbindungen von Clients über das Websocket-Protokoll zulässt und auf Nachrichten individuell reagieren kann.
 
-## verwendete Daten
+## Events und die dabei verwendeten Daten
+
+* Connect: Ein neu geöffneter Client versucht sich zu verbinden und speichert die Verbindung ab, sobald der Server die Verbindung akzeptiert, zurück vom Server kommt eine neu erstellte Client-ID zurück, die sowohl vom Server als auch vom Client für zukünftige Interaktionen gespeichert werden.
+
+* Create: eine
+
+
 ## Interaktion und Kommunikation
+
+Die Daten, die zwischen den Client(s) und dem Server versendet werden, sind allesamt zusammengefasste ,,Payloads" im JSON-Format. Darin befindet sich immer ein Methodenname (als String), welcher das konkrete Event kennzeichnet und die für die Methode benötigten Daten (können von jedem Datentyp sein, egal ob Integer, String, Arrays oder wie in unserem Fall auch ganze Bilder).
+
 ### Unterstützung von Endgeräten
 
 # Frontend und UI des Systems
