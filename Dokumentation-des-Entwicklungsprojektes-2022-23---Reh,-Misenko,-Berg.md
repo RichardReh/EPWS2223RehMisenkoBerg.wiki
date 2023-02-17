@@ -59,8 +59,27 @@ In dem Prozess dieses Projekt zu verwirklichen, wurden mit der Zeit immer mehr P
 ### Stakeholderanalyse
 
 # Architektur des Systems
+HIER SOLLTE DAS BILD DES ARCHITEKTURDIAGRAMS FOLGEN
+
+Grundlegend besteht das System aus einem Server und mindestens einem Client (Systemnutzung macht aber erst Sinn ab 2 Clients).
+
+Der Server besitzt 2 Caches, jeweils einen für die Speicherung der an ihn verbundenen Clients und einen für die laufenden Sitzungen, denen die Clients wiederum beitreten können. Außerdem nutzt der Server das Websocket-Protokoll, um als Websocket-Server zu agieren, da über dieses Protokoll die Kommunikation zwischen dem Server und den Clients stattfindet.
+
+Der Cache für die Clients ist ein Hashmap-Objekt, welches in jeden Eintrag die Verbindung zu einem Client speichert.
+Und der Cache für die Sitzungen ist ebenfalls ein Hashmap-Obejekt. Hierbei wird aber für jede Session ein Eintrag erstellt mit einer Sitzungs-ID, einem Array, welches die an die Sitzung beigetretenen Clients speichert und dem gerade aktuellstem Bild aus der Session (wird jedes Mal aktualisiert nachdem ein Bild hochgeladen oder annotiert wird).
+
+Die Clients sind vom Aufbau her folgendermaßen zu verstehen:
+Jeder Client erhält vom Server eine Client-ID. Diese erhält jeder Client sofort nachdem der Client in einem Browserfenster geöffnet wurde, da diese sofort eine Websocket-Verbindung mit dem Server eingehen und daraufhin das erste Event auslösen, welches zum Erhalten der eigenen Client-ID führt.
+Die Websocket-Verbindung zum Server wird ebenfalls gespeichert und kann (programmatisch) auch referenziert werden. Nachdem ein Client einer Sitzung beigetreten ist, speichert dieser auch die zugehörige Sitzungs-ID, da diese gebraucht wird um entsprechend Daten nur an alle Clients (über den Server) zu senden, die sich ebenfalls in derselben Sitzung befinden. Wenn ein Bild in der Sitzung hochgeladen wird, speichern alle Clients das Bild bei sich im Cache ab, um wiederum das unbearbeitete Bild referenzieren zu können (für das Abrufen Bildes vor allen Änderungen, die damit gemacht werden können).
+Außerdem hat jeder Client auch sein eigenes Wiederherstellungsarray, welches jedes mal Bildinformationen speichert mit dem jeweils veränderten Schritt durch das Annotieren mit einem Stift, unabhängig davon welcher Client etwas am Bild verändert hat. Durch dieses Array lassen sich Schritte rückgängig machen, so lange bis die Schritte wieder zurück zum Originalbild führen.
+
+Die Daten, die zwischen den Client(s) und dem Server versendet werden, sind allesamt zusammengefasste ,,Payloads" im JSON-Format. Darin befindet sich immer ein Methodenname (als String), welcher das konkrete Event kennzeichnet und die für die Methode benötigten Daten (können von jedem Datentyp sein, egal ob Integer, String, Arrays oder wie in unserem Fall auch ganze Bilder).
+ 
+
 ## Recherche der Systemkomponenten
 ## Bibliotheken und Frameworks
+
+
 ## verwendete Daten
 ## Interaktion und Kommunikation
 ### Unterstützung von Endgeräten
