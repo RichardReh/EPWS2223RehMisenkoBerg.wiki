@@ -180,14 +180,14 @@ Unser Ansatz es mit Peer to Peer umzusetzen sieht wie folgt aus, es ist ein Auss
     //LOGIK FÜR PEER TO PEER CONNECTION
     function onPeerData(id, data) {
     console.log(`data from ${id}`, data);
-}
-function connect() {
-    // cleanup peer connections not in peer ids
-    Object.keys(peerConnections).forEach(id => {
-        if (!peerIds.includes(id)) {
-            peerConnections[id].destroy();
-            delete peerConnections[id];
-        }
+    }
+    function connect() {
+        // cleanup peer connections not in peer ids
+        Object.keys(peerConnections).forEach(id => {
+            if (!peerIds.includes(id)) {
+                peerConnections[id].destroy();
+                delete peerConnections[id];
+            }
     });
     if (peerIds.length === 1) {
         initiator = true;
@@ -211,20 +211,24 @@ function connect() {
         peer.on('data', (data) => onPeerData(id, data));
         peerConnections[id] = peer;
     });
-}
-function signal(id, data) {
-    if (peerConnections[id]) {
-        peerConnections[id].signal(data);
     }
-}
-function broadcast(data) {
-    Object.values(peerConnections).forEach(peer => {
-        peer.send(data);
-    });
-}
-function onPeerData(id, data) {
-    drawLine(JSON.parse(data));
-}
+
+    function signal(id, data) {
+        if (peerConnections[id]) {
+            peerConnections[id].signal(data);
+        }
+    }
+
+    function broadcast(data) {
+        Object.values(peerConnections).forEach(peer => {
+            peer.send(data);
+        });
+    }
+
+    function onPeerData(id, data) {
+        drawLine(JSON.parse(data));
+    }
+
     // LOGIK FÜR DEN IMAGE UPLOAD
     const image_input = document.querySelector("#image_input");
     //var uploaded_image = "";
