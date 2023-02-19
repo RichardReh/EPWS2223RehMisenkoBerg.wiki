@@ -132,7 +132,17 @@ Außerdem hat jeder Client auch sein eigenes Wiederherstellungsarray, welches je
 
 ## Bibliotheken und Frameworks
 ---- wie kommen wir auf unsere lösungsidee
-Als Bibliotheken bzw. Frameworks wurden Node.JS verwendet um darüber mittels der Express-Libary einen Endpunkt für das öffnen eines Clients im Web zu ermöglichen und ausgelagerte Dateien wie das CSS für das Frontend und Javascript für die Anwendungslogik des Clients mit zu senden, sobald der Client im Browser geöffnet wird. Dazu wurde ein Websocket npm-Package benutzt, dank welchem sich ein Websocket-Server aufsetzen lässt, der wiederum Verbindungen von Clients über das Websocket-Protokoll zulässt und auf Nachrichten individuell reagieren kann. Wir verwenden dieses npm-Package: ,,https://www.npmjs.com/package/websocket" für die Websocket-Kommunikation, weil wir damit bereits aus einem früheren Projekt Erfahrungen gesammelt haben und somit etwas nehmen, das wir schon besser kennen um damit etwas neues bauen.
+Als Bibliotheken bzw. Frameworks wurden Node.JS verwendet um darüber mittels der Express-Libary einen Endpunkt für das öffnen eines Clients im Web zu ermöglichen und ausgelagerte Dateien wie das CSS für das Frontend und Javascript für die Anwendungslogik des Clients mit zu senden, sobald der Client im Browser geöffnet wird. Dazu wurde ein Websocket npm-Package benutzt, dank welchem sich ein Websocket-Server aufsetzen lässt, der wiederum Verbindungen von Clients über das Websocket-Protokoll zulässt und auf Nachrichten individuell reagieren kann. Wir haben uns für das Websocket-Protokoll entschieden, weil das Protokoll einige Vorteile gegenüber dem HTTP-Protokoll bietet wie:
+
+- Sie sind Event-basiert und können daher für Echtzeit-Kommunikationen verwendet werden.
+
+- Sie behalten eine persistente Voll-Duplex Verbindung, wodurch sich Client und Server gleichzeitig und unabhängig voneinander Daten senden können.
+
+- Im Gegenzug zu HTTP haben sie keine Request/Response Methoden, die jedes Mal mit einem großen Header in der Anfrage gesendet werden.
+
+- Websockets sind etwa 5 - 7 Mal schneller als das HTTP-Protokoll.
+
+Diese Punkte sollten unserer Idee zu Gute kommen, wenn Bilder mit eventuell hohen Dateigrößen versendet werden. Durch die Geschwindigkeitsvorteile der Websockets dürften wir eine schnellere Übertragung erwarten und insgesamt die Benutzung des Systems schneller und angenehmer machen. Websockets sollten sich aber auch eignen, da eventuell viele Clients gleichzeitig etwas senden könnten und die Websockets die vielen Anfragen gleichzeitig senden können, weil das Protokoll voll-duplex ist.
 
 ## Events und die dabei verwendeten Daten
 
@@ -171,6 +181,9 @@ Das entwickelte System kann auf allen browserfähigen Endgeräten arbeiten. Sola
 
 # Wichtige Informationen
 ## Entscheidungen
+
+Wir verwenden dieses npm-Package: ,,https://www.npmjs.com/package/websocket" für die Websocket-Kommunikation, weil wir damit bereits aus einem früheren Projekt Erfahrungen gesammelt haben und somit etwas nehmen, das wir schon besser kennen um damit etwas neues bauen.
+
 ## Probleme in der Entwicklung
 
 Anfangs wurde versucht die Kommunikation zwischen den Clients über ,,Peer to Peer" zu ermöglichen. Dadurch hätte man es eventuell schöner darstellen können, wenn jemand zeichnet, dass alle anderen den Zeichnungsvorgang live mitverfolgen können. Leider klappte das nicht und wir mussten stattdessen das Aktualisieren von Informationen zwischen den Clients auf eher asynchroner Weise umsetzen. Wir konnten dies leider auf Grund des Websocket-packages nicht konkret umsetzen, da diese scheinbar (vermutlich) nicht damit kompatibel ist. Wir haben versucht einer Anleitung zu folgen, die den Peer to Peer Code erklärt hat, aber uns ist dann beim Versuch aufgefallen, dass dabei ein anderes Package für die Websockets benutzt wurde. Da wir nun aber schon den gesamten Code schon die Ganze Zeit mit dem von uns verwendeten package geschrieben haben, konnten wir die Idee mit Peer to Peer nicht mehr umsetzen. Ansonsten müssten wir unser gesamtes Projekt komplett neu schreiben, was wiederum viel zu viel Zeit kosten würde und wir nebenbei nicht mal unsere Ziele erreichen könnten. Andere Websocket libaries unterstützen entweder unseren versuchten Ansatz, andere aber wie Websocket.IO haben peer to peer sogar bereits ab Werk mit enthalten.
