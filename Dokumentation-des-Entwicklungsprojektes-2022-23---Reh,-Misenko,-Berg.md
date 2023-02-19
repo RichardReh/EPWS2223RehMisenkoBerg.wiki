@@ -126,8 +126,16 @@ Endprodukt zusammengetragen oder zusammengefasst werden.
 
 ![Präskriptives Domänenmodell](https://user-images.githubusercontent.com/92743195/219943344-ba27e859-db01-446c-930b-5621ebf6614b.png)
 
-
------ kleine erklärungen
+Das nach uns beschriebene präskriptive Domänenmodell beschreibt eine
+verbesserte Art, mit der die Gruppenmitglieder kollaborativ arbeiten können. Hierbei ist
+nun zu sehen, dass im Gegensatz zu vorher nurnoch mobile Endgeräte als ein Medium
+benutzt werden um die Informationen zusammen zu tragen, da die Arbeit in Präsenz
+vollständig digitalisiert ablaufen soll. Dadurch entstehen auch nur noch digitale Artefakte.
+Diese befinden sich dann nicht mehr als einzelne Artefakte in einer Artefaktsammlung,
+sondern bilden alle sofort ein Endprodukt, wodurch kein Aufwand mehr für das
+Zusammentragen der Informationen entsteht und auch keine Zeit unnötig
+dafür aufgebraucht werden muss. Dieses Endprodukt kann man aus unserem System
+exportieren.
 
 ### Kraftfeldanalyse
 Um die Situation des Projektproblems weiter zu analysieren, wurde eine Kraftfeldanalyse erstellt. Diese dient zur Identifikation und Visualisierung der treibenden und bremsenden Einflussfaktoren. Im Grunde geht es um entgegengesetzte Kräfte, welche sich blockieren oder fördern. Durch diese Kräfte wird es relativ klar, welche Aspekte eines Problems mehr Aufmerksamkeit benötigen, um eine passende Lösung zu finden. 
