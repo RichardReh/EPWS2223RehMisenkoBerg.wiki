@@ -177,6 +177,10 @@ Anfangs wurde versucht die Kommunikation zwischen den Clients über ,,Peer to Pe
 
 Unser Ansatz es mit Peer to Peer umzusetzen sieht wie folgt aus, es ist ein Ausschnitt aus dem gesamten Code um es auf den Peer To Peer Anteil des Codes zu reduzieren:
 
+Eingebunden wurde noch ein script für den Peer to Peer Code:
+
+    <script src="https://unpkg.com/simple-peer@9.7.2/simplepeer.min.js"></script>
+
     //LOGIK FÜR PEER TO PEER CONNECTION
     function onPeerData(id, data) {
     console.log(`data from ${id}`, data);
