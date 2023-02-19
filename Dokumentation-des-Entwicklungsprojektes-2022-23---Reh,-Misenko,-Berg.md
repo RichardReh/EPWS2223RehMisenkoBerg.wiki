@@ -55,7 +55,26 @@ In dem Prozess dieses Projekt zu verwirklichen, wurden mit der Zeit immer mehr P
 
 ## Projektplan und Modelle
 
-------Projektplan fehlt
+Da dieses Projekt in dem Sinne des Moduls Entwicklungsprojekt bearbeitet wurde, hat sich die Gruppe an die gegebenen Zeiten der Audits gerichtet. Diese waren in einem Abstand von 4 Wochen gelegt. Zu jedem Audit war eine Anzahl an Artefakten und Prototypen geplant.
+
+Für den ersten Audit war die Problemstellung und Lösungsidee geplant. Dazu kamen noch wichtige Planungsmodelle wie ein Domänenmodell, ein Zielhierarchie und Spezifikationen der architekturellen Proof of Concepts. Doch nach dem ersten Audit wurde es direkt klar, dass es eine Herausforderung wird, sich vollständig für jeden Audit vorzubereiten. Die Gruppe hatte sich darauf geeinigt iterativ an das Projekt sich ranzutasten.
+
+Aus diesem Grund wurde der folgende Plan erstellt:
+
+
+1. Projektproblem und Domäne festlegen
+2. Problmeszenario erstellen
+3. Allgemeine Ziele festlegen 
+4. Alleinstellungsmerkmal herausfinden
+5. Brainstorming Modell anwenden (Kraftfeldanalyse)
+6. Projektrisiken finden
+7. Erste Proof of Concepts definieren
+8. Zielhierarchie entwickeln
+9. Architektur planen
+10. Proof of Concepts verwirklichen
+11. Main Prototype entwickeln
+
+Im ganzen Verlauf dieses Projektes wurde viele Aspekte und Artefakte iteriert und verbessert. Aus diesem Grund gab es keinen genauen Zeitplan. Es wurde sich trotzdem nach den Terminen der Audits gerichtet. Durch diesen Prozess wurde die Zeit eventuell nicht optimal genutzt, jedoch wurden bestimmte iterierte Teile nach eigenen Wünschen stark ausgearbeitet. Am ende der Dokumentation wird noch einmal auf das Zeitmanagement eingegangen und wie man es eventuell noch raffinierter hätte gestalten können.
 
 ### Domänenmodelle
 Durch das iterative Arbeiten und den konstanten Überarbeitungen, wurden eine Reihe von Domänenmodellen erstellt. In diesem Abschnitt werden nur die entgültige Variante des Modells gezeigt. Alle vorherigen Varianten können in den Schaubilder-Ordner oder in den Audits-Ordner wiedergefunden werden.
