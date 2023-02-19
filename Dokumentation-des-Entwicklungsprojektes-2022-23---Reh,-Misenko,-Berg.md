@@ -180,7 +180,7 @@ Unser Ansatz es mit Peer to Peer umzusetzen sieht wie folgt aus, es ist ein Auss
     //LOGIK FÜR PEER TO PEER CONNECTION
     function onPeerData(id, data) {
     console.log(`data from ${id}`, data);
-    }
+}
 function connect() {
     // cleanup peer connections not in peer ids
     Object.keys(peerConnections).forEach(id => {
@@ -196,7 +196,6 @@ function connect() {
         if (id === clientId || peerConnections[id]) {
             return;
         }
-
         let peer = new SimplePeer({
             initiator: initiator
         });
@@ -227,7 +226,6 @@ function onPeerData(id, data) {
     drawLine(JSON.parse(data));
 }
     // LOGIK FÜR DEN IMAGE UPLOAD
-
     const image_input = document.querySelector("#image_input");
     //var uploaded_image = "";
 
