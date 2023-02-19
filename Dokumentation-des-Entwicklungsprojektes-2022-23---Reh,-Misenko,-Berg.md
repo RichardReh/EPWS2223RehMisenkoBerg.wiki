@@ -213,19 +213,16 @@ function connect() {
         peerConnections[id] = peer;
     });
 }
-
 function signal(id, data) {
     if (peerConnections[id]) {
         peerConnections[id].signal(data);
     }
 }
-
 function broadcast(data) {
     Object.values(peerConnections).forEach(peer => {
         peer.send(data);
     });
 }
-
 function onPeerData(id, data) {
     drawLine(JSON.parse(data));
 }
