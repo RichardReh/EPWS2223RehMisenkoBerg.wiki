@@ -132,8 +132,7 @@ Außerdem hat jeder Client auch sein eigenes Wiederherstellungsarray, welches je
 
 ## Bibliotheken und Frameworks
 ---- wie kommen wir auf unsere lösungsidee
-
-Als Bibliotheken bzw. Frameworks wurden Node.JS verwendet um darüber mittels der Express-Libary einen Endpunkt für das öffnen eines Clients im Web zu ermöglichen und ausgelagerte Dateien wie das CSS für das Frontend und Javascript für die Anwendungslogik des Clients mit zu senden, sobald der Client im Browser geöffnet wird. Dazu wurde ein Websocket npm-Package benutzt, dank welchem sich ein Websocket-Server aufsetzen lässt, der wiederum Verbindungen von Clients über das Websocket-Protokoll zulässt und auf Nachrichten individuell reagieren kann.
+Als Bibliotheken bzw. Frameworks wurden Node.JS verwendet um darüber mittels der Express-Libary einen Endpunkt für das öffnen eines Clients im Web zu ermöglichen und ausgelagerte Dateien wie das CSS für das Frontend und Javascript für die Anwendungslogik des Clients mit zu senden, sobald der Client im Browser geöffnet wird. Dazu wurde ein Websocket npm-Package benutzt, dank welchem sich ein Websocket-Server aufsetzen lässt, der wiederum Verbindungen von Clients über das Websocket-Protokoll zulässt und auf Nachrichten individuell reagieren kann. Wir verwenden dieses npm-Package: ,,https://www.npmjs.com/package/websocket" für die Websocket-Kommunikation, weil wir damit bereits aus einem früheren Projekt Erfahrungen gesammelt haben und somit etwas nehmen, das wir schon besser kennen um damit etwas neues bauen.
 
 ## Events und die dabei verwendeten Daten
 
