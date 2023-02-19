@@ -79,6 +79,7 @@ Die Gruppe hat sich für dieses simples Modell entschieden, da es einen guten Ei
 
 ![kraftfeldanalyse](https://user-images.githubusercontent.com/92743195/219944428-697c0b80-b425-4a75-87e7-fd10c024eb03.png)
 
+Aus der Kraftfeldanalyse hat sich das Ergebnis entwickelt, dass es mehr hemmende Faktoren gibt als fördernde. Mit dieser Information kann das System so erstellt werden, dass die hemmende Faktoren beseitigt werden und es eine Lösung für das Projektproblem gibt.
 
 ### Stakeholderanalyse
 
@@ -139,6 +140,8 @@ Wie schon gesagt, wird bei jeder Interaktion eine Payload erstellt, die den Meth
 Die Daten, die zwischen den Client(s) und dem Server versendet werden, sind allesamt zusammengefasste ,,Payloads" im JSON-Format. Darin befindet sich immer ein Methodenname (als String), welcher das konkrete Event kennzeichnet und die für die Methode benötigten Daten (können von jedem Datentyp sein, egal ob Integer, String, Arrays oder wie in unserem Fall auch ganze Bilder).
 
 ### Unterstützung von Endgeräten
+
+Das entwickelte System kann auf allen browserfähigen Endgeräten arbeiten. Solange man eine Internetverbindung hat und eine Browser verwenden kann, sollte das System funktionieren. Der Arbeitsbereich des Canvas (Das Bild was man bemalen kann) wurde auch so erstellt, dass es sich an die Größe des Bildschirmes anpasst. Es bestehen ein paar Bugs und Probleme, die mit dem bestücken der Information zu tun haben. Im weiteren Verlauf der Dokumentation werden diese noch einmal aufgegriffen. 
 
 # Frontend und UI des Systems
 ## Ziele des Frontends
