@@ -4,6 +4,7 @@ Dieses Projekt befasst sich mit Gruppenarbeiten sowie dem kollaborativem Arbeite
 In der folgenden Dokumentation werden wesentliche Aspekte dieses Projektes erläutert. Darunter fallen architekturelle Informationen über das System sowie Planungen, Konzepte und Modelle. 
 
 ## Grundkonzept
+Dies ist die Version vom ganzen Anfang des Projekts gewesen, die sich mittlerweile geändert hat:
 
 Egal ob in Gruppenarbeiten oder Team-Besprechungen, wenn in Präsenz an einer Idee gearbeitet wird, kann dies manchmal etwas schwierig sein die konkreten Ideen miteinander zu besprechen bzw. den anderen rüberzubringen. Da man auch oft versucht die Ideenbestandteile erst mal für sich zu notieren und jeder aus der Gruppe seine Arbeitsweise hat, werden dabei verschiedene Medien benutzt (blankes Papier, Word-Dokument, Textdokument etc.), wobei es dann umso schwieriger wird alle notierten Sachen dann zusammen zu bringen. Und auch wenn alle sich auf ein Medium einigen, arbeitet jeder erst für sich und es entstehen viele Ideenartefakte / Dateien, die nachher schwer zusammenzufassen sind.
 
@@ -20,6 +21,9 @@ Eigene Erfahrung aus Gruppenarbeiten in der Schule und im Studium.
 http://groups.uni-paderborn.de/psychologie/scha_Gruppen-Teams_Einflussfaktoren%20der%20Gruppenleistung.pdf
 
 https://hochschulinitiative-deutschland.de/blog/gruppenarbeit-vorteile-nachteile
+
+
+Das aktuelle Grundkonzept ist auf der README.md zu sehen. 
 
 ### Alleinstellungsmerkmal
 Dieses Projekt unterscheidet sich in ein paar wenigen Aspekten von Konkurrenten in diesem Feld.
