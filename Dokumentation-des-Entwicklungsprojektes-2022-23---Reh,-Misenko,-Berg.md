@@ -201,8 +201,7 @@ Das entwickelte System kann auf allen browserfähigen Endgeräten arbeiten. Sola
 # Frontend und UI des Systems
 ## Ziele des Frontends
 ## Komponente
-### Interaktion mit Server
-### verwendete Daten
+
 
 # Proof of Concepts
 
