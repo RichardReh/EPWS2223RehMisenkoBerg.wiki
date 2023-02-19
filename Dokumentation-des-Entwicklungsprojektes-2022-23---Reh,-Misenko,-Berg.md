@@ -124,6 +124,7 @@ Endprodukt zusammengetragen oder zusammengefasst werden.
 #### Präskreptives Domänenmodell:
 
 
+![Präskreptives Modell](https://user-images.githubusercontent.com/92743195/219962461-bcf5f953-0daa-4521-86c7-013265d8bf10.png)
 
 
 
