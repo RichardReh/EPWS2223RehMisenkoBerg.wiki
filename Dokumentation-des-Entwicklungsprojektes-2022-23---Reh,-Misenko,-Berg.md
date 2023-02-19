@@ -103,7 +103,24 @@ Durch das iterative Arbeiten und den konstanten Überarbeitungen, wurden eine Re
 
 ![Deskriptives Domänenmodell](https://user-images.githubusercontent.com/92743195/219943314-f1f8b98c-5288-4ed5-81e1-5d65a1c06b76.png)
 
------ kleine erklärung 
+Bei der Domänenmodellanalyse haben wir versucht zu überdenken, welche
+Domänen und Entitäten eine Rolle spielen und wie die aktuell kollaborative Arbeit
+innerhalb von Gruppen (bspw. Schul/Studium-Gruppen oder Team-Arbeiten) aussieht.
+Insgesamt sieht das deskriptive Domänenmodell folgendermaßen aus:
+Es gibt einen Raum (oder auch allgemein eine Umgebung) in der Präsenzsitzung(en)
+stattfinden können. In diesen Präsenzsitzungen treffen sich die Gruppenmitglieder um
+gemeinsam zusammen kollaborativ zu arbeiten. Ein Gruppenmitglied nutzt ein Medium,
+auf welchem er seine Informationen zu einem Artefakt zusammenstellt. Dieses Medium
+ist entweder auf Papierbasis oder auf einem mobilen Endgerät sowie anderen
+aufgelisteten Medien. Die Artefakte, die dann dadurch entstehen können beispielsweise
+entweder Notizen oder ein Text auf Papier (eventuell College-Block, Heft, blankes DINA4 Papier), eine Skizze (entweder auf Papier oder digital), eine Word-Datei oder eine
+Grafik (und diverse andere Medien) sein. Insgesamt entsteht eine Artefaktsammlung die
+aus allen Artefakten besteht, welche alle Gruppenmitglieder erarbeitet haben. Alle
+Artefakte müssen aber noch für alle Gruppenmitglieder gleich ersichtlich und zugänglich
+sein, weswegen alles nicht auf den einzelnen Medien gelassen werden kann, auf denen
+die Informationen jeweils erarbeitet wurden. Daher muss noch alles zu einem
+Endprodukt zusammengetragen oder zusammengefasst werden.
+
 #### Präskreptives Domänenmodell:
 
 
