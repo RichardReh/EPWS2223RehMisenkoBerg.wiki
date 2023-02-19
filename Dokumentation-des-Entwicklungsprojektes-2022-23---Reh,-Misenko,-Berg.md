@@ -280,8 +280,12 @@ Eingebunden wurde noch ein script für den Peer to Peer Code:
             context.stroke();
         }
 
--- Asynchronität statt peer to peer
--- Versetztes Annotieren/Zeichnen auf dem Bildschirm
+
+Als wir im Projekt an dem Punkt waren, dass das Annotieren von Informationen/Zeichnen auf dem Bild ermöglicht werden sollte, stießen wir auf ein Problem mit der konkreten Position zum Zeichnen. Die Position des gezeichneten Striches und der tatsächlichen Position der Maus war zu weit auseinander und schien immer größer zu werden, je weiter unten rechts auf dem Bild gezeichnet wird. Dies haben wir letztendlich behoben, indem wir einen Faktor errechnet haben, den man mit der bestimmten Mausposition multiplizieren muss, um die relative Position auf dem Canvas zu der Maus zu bekommen. Dazu wird die Länge und Breite des Canvas-Elements genommen und beide Werte dann durch die Originalgröße des hochgeladenen Bildes geteilt, anschließend wird der Kehrwert der daraus errechneten Werte ermittelt. Diese(r) Kehrwert(e) ist der Faktor, der noch mit der bestimmten Mausposition multipliziert werden muss. Dadurch konnten wir für alle Bilderauflösungen die relative Zeichnungsposition dynamisch ermitteln lassen und den gewünschten Effekt erzielen (nämlich dass der gezeichnete Strich immer auf der richtigen Mausposition erscheint).
+
+
+Es gibt noch einen unbehobenen Bug, der damit zu tun hat, dass ein spät beigetretener Client die Undo Funktion nicht richtig benutzen kann. Das passiert nicht, wenn mehrere Clients erst der Sitzung beitreten und dann alle dasselbe Bild erhalten, sondern erst wenn ein Client beitritt, nachdem bereits ein Bild hochgeladen wurde. Dann erscheint das aktuelle Bild (auch mit den Annotationen) zwar auch für den neu beigetretenen Client, jedoch kann dieser neue Client die Undo Funktion nicht richtig benutzen, weil sein Wiederherstellungsarray nicht auf demselben Stand ist, wie das der anderen Clients. Angesichts der verbleibenden Zeit des Projekts können wir den Bug erst mal nicht beheben. Diesen Bug kann man aber eigentlich einfach beheben, indem man das Wiederherstellungsarray noch zusätzlich auf dem Server in der Sitzung speichert, und nur in dem Fall sendet, wenn ein neuer Client beitritt. Ansonsten speichert jeder Client sein eigenes Wiederherstellungsarray und halten dieses auch synchron, damit wie schon gesagt nicht unnötigerweise ständig Bildinformationen vom Server extra heruntergeladen werden müssen.
+   
 -- Bug mit dem Undo für beigetretene Clients nachdem bereits ein Bild hochgeladen wurde
 -- Universelle Größe für alle Bilderauflösungen auf dem Frontend finden.
 
