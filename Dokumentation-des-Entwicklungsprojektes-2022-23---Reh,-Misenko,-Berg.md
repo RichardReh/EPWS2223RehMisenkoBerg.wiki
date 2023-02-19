@@ -70,7 +70,8 @@ Durch das iterative Arbeiten und den konstanten Überarbeitungen, wurden eine Re
 ### Stakeholderanalyse
 
 # Architektur des Systems
-HIER SOLLTE DAS BILD DES ARCHITEKTURDIAGRAMS FOLGEN
+![Architektur unseres Projekts](https://user-images.githubusercontent.com/92250328/219943639-ad9b0388-0f12-4984-a766-8326b908e1a8.png)
+
 
 Grundlegend besteht das System aus einem Server und mindestens einem Client (Systemnutzung macht aber erst Sinn ab 2 Clients).
 
