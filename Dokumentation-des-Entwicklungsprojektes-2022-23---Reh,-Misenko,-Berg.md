@@ -181,6 +181,8 @@ Eingebunden wurde noch ein script für den Peer to Peer Code:
 
     <script src="https://unpkg.com/simple-peer@9.7.2/simplepeer.min.js"></script>
 
+-
+
     //LOGIK FÜR PEER TO PEER CONNECTION
     function onPeerData(id, data) {
     console.log(`data from ${id}`, data);
