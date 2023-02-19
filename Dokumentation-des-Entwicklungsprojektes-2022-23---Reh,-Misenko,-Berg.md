@@ -74,7 +74,23 @@ Durch das iterative Arbeiten und den konstanten Überarbeitungen, wurden eine Re
 ----- kleine erklärungen
 
 ### Kraftfeldanalyse
+Um die Situation des Projektproblems weiter zu analysieren, wurde eine Kraftfeldanalyse erstellt. Diese dient zur Identifikation und Visualisierung der treibenden und bremsenden Einflussfaktoren. Im Grunde geht es um entgegengesetzte Kräfte, welche sich blockieren oder fördern. Durch diese Kräfte wird es relativ klar, welche Aspekte eines Problems mehr Aufmerksamkeit benötigen, um eine passende Lösung zu finden. 
+Die Gruppe hat sich für dieses simples Modell entschieden, da es einen guten Einblick über Probleme und interessante Aspekte bietet. 
+
+![kraftfeldanalyse](https://user-images.githubusercontent.com/92743195/219944428-697c0b80-b425-4a75-87e7-fd10c024eb03.png)
+
+
 ### Stakeholderanalyse
+
+Um alle beteiligten Personen festzustellen, wurde eine Stakeholderanalyse erstellt. Dabei wurden zuerst grobe Gruppen festgelegt, welche eventuell an dem System interessiert wären. Anhand dieser Gruppen konnte man sich ein detailliertes Bild einer einzelnen Person erstellen. Mit dieser Information wurde anschließend ein User-Profile erstellt. Dieses dient zu dem Verständnis, welche Personen mit bestimmten Eigenschaften das System verwenden wollen. Anhand möglichen Interessen und Information dieser Personen wurden weitere Aspekte des Systems überarbeitet und verändert. 
+
+#### Stakeholderanalyse - Gruppen
+![Stakeholderanalyse Gruppen](https://user-images.githubusercontent.com/92743195/219945204-71a849a3-71a6-4fb7-8ba5-d3bee081c295.png)
+
+#### Stakeholderanalyse - User Profile
+![Stakeholderanalyse User Profile](https://user-images.githubusercontent.com/92743195/219945235-7ec41266-1fe8-48ae-a3e3-7e0b55301901.png)
+
+
 
 # Architektur des Systems
 ![Architektur unseres Projekts](https://user-images.githubusercontent.com/92250328/219943639-ad9b0388-0f12-4984-a766-8326b908e1a8.png)
