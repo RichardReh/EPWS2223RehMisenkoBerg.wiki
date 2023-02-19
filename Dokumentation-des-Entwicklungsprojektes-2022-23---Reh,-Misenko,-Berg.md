@@ -54,6 +54,9 @@ In dem Prozess dieses Projekt zu verwirklichen, wurden mit der Zeit immer mehr P
 * In dem System sollte man auch die Bilder mit Informationen bestücken. Dies sollte durch einen virtuellen Stift möglich sein.
 
 ## Projektplan und Modelle
+
+------Projektplan fehlt
+
 ### Domänenmodelle
 Durch das iterative Arbeiten und den konstanten Überarbeitungen, wurden eine Reihe von Domänenmodellen erstellt. In diesem Abschnitt werden nur die entgültige Variante des Modells gezeigt. Alle vorherigen Varianten können in den Schaubilder-Ordner oder in den Audits-Ordner wiedergefunden werden.
 
@@ -61,10 +64,14 @@ Durch das iterative Arbeiten und den konstanten Überarbeitungen, wurden eine Re
 
 ![Deskriptives Domänenmodell](https://user-images.githubusercontent.com/92743195/219943314-f1f8b98c-5288-4ed5-81e1-5d65a1c06b76.png)
 
+----- kleine erklärung 
 #### Präskreptives Domänenmodell:
+
 
 ![Präskriptives Domänenmodell](https://user-images.githubusercontent.com/92743195/219943344-ba27e859-db01-446c-930b-5621ebf6614b.png)
 
+
+----- kleine erklärungen
 
 ### Kraftfeldanalyse
 ### Stakeholderanalyse
@@ -86,8 +93,9 @@ Die Websocket-Verbindung zum Server wird ebenfalls gespeichert und kann (program
 Außerdem hat jeder Client auch sein eigenes Wiederherstellungsarray, welches jedes mal Bildinformationen speichert mit dem jeweils veränderten Schritt durch das Annotieren mit einem Stift, unabhängig davon welcher Client etwas am Bild verändert hat. Durch dieses Array lassen sich Schritte rückgängig machen, so lange bis die Schritte wieder zurück zum Originalbild führen.
  
 
-## Recherche der Systemkomponenten
+
 ## Bibliotheken und Frameworks
+---- wie kommen wir auf unsere lösungsidee
 
 Als Bibliotheken bzw. Frameworks wurden Node.JS verwendet um darüber mittels der Express-Libary einen Endpunkt für das öffnen eines Clients im Web zu ermöglichen und ausgelagerte Dateien wie das CSS für das Frontend und Javascript für die Anwendungslogik des Clients mit zu senden, sobald der Client im Browser geöffnet wird. Dazu wurde ein Websocket npm-Package benutzt, dank welchem sich ein Websocket-Server aufsetzen lässt, der wiederum Verbindungen von Clients über das Websocket-Protokoll zulässt und auf Nachrichten individuell reagieren kann.
 
