@@ -116,9 +116,8 @@ aufgelisteten Medien. Die Artefakte, die dann dadurch entstehen können beispiel
 entweder Notizen oder ein Text auf Papier (eventuell College-Block, Heft, blankes DINA4 Papier), eine Skizze (entweder auf Papier oder digital), eine Word-Datei oder eine
 Grafik (und diverse andere Medien) sein. Insgesamt entsteht eine Artefaktsammlung die
 aus allen Artefakten besteht, welche alle Gruppenmitglieder erarbeitet haben. Alle
-Artefakte müssen aber noch für alle Gruppenmitglieder gleich ersichtlich und zugänglich
-sein, weswegen alles nicht auf den einzelnen Medien gelassen werden kann, auf denen
-die Informationen jeweils erarbeitet wurden. Daher muss noch alles zu einem
+Artefakte sind aber noch nicht für alle Gruppenmitglieder gleich ersichtlich und zugänglich.
+Damit aber alle dieselbe erarbeitete Information sehen können, muss noch alles zu einem
 Endprodukt zusammengetragen oder zusammengefasst werden.
 
 #### Präskreptives Domänenmodell:
@@ -126,7 +125,11 @@ Endprodukt zusammengetragen oder zusammengefasst werden.
 
 ![Präskreptives Modell](https://user-images.githubusercontent.com/92743195/219962461-bcf5f953-0daa-4521-86c7-013265d8bf10.png)
 
-
+Das nach uns beschriebene präskriptive Domänenmodell beschreibt eine
+verbesserte Art, mit der die Gruppenmitglieder kollaborativ arbeiten können. Hierbei ist
+nun zu sehen, dass im Gegensatz zu vorher nur noch mobile Endgeräte als ein Medium
+benutzt werden um die Informationen zu teilen, da die Arbeit in Präsenz
+mit digitalisierter Unterstützung ablaufen soll. Ein Artefakt ist in dem Sinne eine Grafik/Bild oder eine Notiz (eventuell als Text oder Zeichnung oder ähnliches). Zusammen ergibt sich aber ein Endprodukt, welches man aus unserem System exportieren kann. Allerdings ist dies nicht das Hauptziel des Systems, sondern dass die Informationen auf einem Medium für alle synchron und gleich dargestellt werden.
 
 ### Kraftfeldanalyse
 Um die Situation des Projektproblems weiter zu analysieren, wurde eine Kraftfeldanalyse erstellt. Diese dient zur Identifikation und Visualisierung der treibenden und bremsenden Einflussfaktoren. Im Grunde geht es um entgegengesetzte Kräfte, welche sich blockieren oder fördern. Durch diese Kräfte wird es relativ klar, welche Aspekte eines Problems mehr Aufmerksamkeit benötigen, um eine passende Lösung zu finden. 
