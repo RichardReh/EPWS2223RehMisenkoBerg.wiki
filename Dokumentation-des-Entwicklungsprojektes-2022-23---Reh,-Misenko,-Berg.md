@@ -12,7 +12,7 @@ Ein Aspekt wäre die unkomplizierte und schnelle Einrichtung des Arbeitsraumes o
 Andere Anbieter von Software in diesem Gebiet bestehen eher darauf, dass ihr Service erst nach einer Registrierung in dem System verwendbar wird. Darüber hinaus gibt es eine beachtende Menge an Anbieter, welche ähnliche Lösungen bieten. Wenn dann jeder in einer Gruppe ein anderes System verwendet, muss man sich vor der Registrierung noch auf eins einigen. Unser System erleichtert diese Entscheidung gerade für solche diverse Gruppen. Ohne Anmeldung, dem Herunterladen einer Software oder sogar ohne externe Datenkabel, Speichermedien und anderer Hardware kann die Gruppe schnell ihre Information betrachten. Das einzige was dafür gebraucht wird sind die Mitglieder selbst, ein browserfähiges Endgerät, eine Internetverbindung und Informationen und Artefakte, über welche die Gruppe diskutieren möchte.
 
 ## Nutzungsproblem und Domäne
-In dem Exposé wurden wesentlichen Punkte genannt. Dieses Projekt soll allgemein das kollaborative Arbeiten in Präsenz angenehmer machen. Wichtig hier ist die Information, dass dieses Projekt nicht andere Software ersetzen soll. Das Projekt soll lediglich als Hilfe dienen um Artefakte in Gruppensitzungen anzusehen und dieses mit Zeichenfunktionen zu kommentieren. Kurzgesagt soll das Diskutieren und Besprechen über Artefakte in Gruppen erleichtert werden.
+In dem Exposé wurden wesentlichen Punkte schon genannt. Dieses Projekt soll allgemein das kollaborative Arbeiten in Präsenz angenehmer machen. Wichtig hier ist die Information, dass dieses Projekt nicht andere Software ersetzen soll. Das Projekt soll lediglich als Hilfe dienen um Artefakte in Gruppensitzungen anzusehen und dieses mit Zeichenfunktionen zu kommentieren. Kurzgesagt soll das Diskutieren und Besprechen über Artefakte in Gruppen erleichtert werden.
 
 ### Problemszenario
 Eine Gruppe von Studenten bewältigen eine Projektidee für ein Modul. Da sie alle in der Hochschule sind, möchten sie bevorzugt in Präsenz arbeiten. Dafür setzen sie sich in einem freien Raum, um diesen für ihre Gruppenarbeit zu verwenden. Die Gruppe besteht aus einer Anzahl an diversen Personen mit unterschiedlichen Fähigkeiten, Ideen und ihrer eigenen Arbeitsweise. Daher haben sie unterschiedliche Geräte, mit denen sie es gewohnt sind zu arbeiten. Sie unterteilen sich die jeweiligen Aufgaben und legen mit der Bearbeitung los. Jeder nutzt sein bevorzugtes Medium zum auffassen der gesammelten Informationen. Einer verwendet ein Word-Dokument auf seinem Laptop, der andere besitzt kein Programm und schreibt seine recherchierten Informationen in einen Text Editor und sammelt einige passende Grafiken dazu, und ein anderer wiederum benutzt zwar ein mobiles Endgerät zur Recherche, schreibt seine Informationen aber zusammengefasst in sein College-Block. Irgendwann sind sie nun alle mit ihrem zugewiesenem Teil fertig und haben eine Reihe an Dokumenten und Artefakten, welche zwar alle zur Sache beitragen, aber insgesamt zusammen schwer überblickbar sind. Da jeder ein andere Medium verwendet hat, muss einer nun alle Informationen wieder auf ein Medium zusammenfassen, damit alle Informationen auch für alle gleich überblickbar und zugänglich sind. Dies ist ein enormer Aufwand, welcher leider nicht weg zu denken ist, vor allem wenn man nicht immer nur digitale Medien verwendet, und man somit die Informationen nicht kopieren kann. Insgesamt hat die Gruppe mehr Aufwand und Zeit noch dafür investiert, als es eigentlich insgesamt für die gesamte Gruppenarbeit geplant war.
@@ -51,10 +51,21 @@ In dem Prozess dieses Projekt zu verwirklichen, wurden mit der Zeit immer mehr P
 
 * Das Grundkonzept ist es Informationen zu teilen. Vorübergehend sollten Bilder (JPEGs/PNGs) geteilt werden. In der Zukunft dieses Systems muss diese Funktion ausgebaut werden. 
 
-* In dem System sollte man auch die Bilder mit Informationen bestücken. Dies sollte durch einen virtuellen Stift möglich sein
+* In dem System sollte man auch die Bilder mit Informationen bestücken. Dies sollte durch einen virtuellen Stift möglich sein.
 
 ## Projektplan und Modelle
 ### Domänenmodelle
+Durch das iterative Arbeiten und den konstanten Überarbeitungen, wurden eine Reihe von Domänenmodellen erstellt. In diesem Abschnitt werden nur die entgültige Variante des Modells gezeigt. Alle vorherigen Varianten können in den Schaubilder-Ordner oder in den Audits-Ordner wiedergefunden werden.
+
+#### Deskriptives Domänenmodell:
+
+![Deskriptives Domänenmodell](https://user-images.githubusercontent.com/92743195/219943314-f1f8b98c-5288-4ed5-81e1-5d65a1c06b76.png)
+
+#### Präskreptives Domänenmodell:
+
+![Präskriptives Domänenmodell](https://user-images.githubusercontent.com/92743195/219943344-ba27e859-db01-446c-930b-5621ebf6614b.png)
+
+
 ### Kraftfeldanalyse
 ### Stakeholderanalyse
 
