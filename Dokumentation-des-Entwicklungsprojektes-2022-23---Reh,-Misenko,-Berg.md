@@ -131,7 +131,7 @@ Außerdem hat jeder Client auch sein eigenes Wiederherstellungsarray, welches je
 
 
 ## Bibliotheken und Frameworks
----- wie kommen wir auf unsere lösungsidee
+
 Als Bibliotheken bzw. Frameworks wurden Node.JS verwendet um darüber mittels der Express-Libary einen Endpunkt für das öffnen eines Clients im Web zu ermöglichen und ausgelagerte Dateien wie das CSS für das Frontend und Javascript für die Anwendungslogik des Clients mit zu senden, sobald der Client im Browser geöffnet wird. Dazu wurde ein Websocket npm-Package benutzt, dank welchem sich ein Websocket-Server aufsetzen lässt, der wiederum Verbindungen von Clients über das Websocket-Protokoll zulässt und auf Nachrichten individuell reagieren kann. Wir haben uns für das Websocket-Protokoll entschieden, weil das Protokoll einige Vorteile gegenüber dem HTTP-Protokoll bietet wie:
 
 - Sie sind Event-basiert und können daher für Echtzeit-Kommunikationen verwendet werden.
@@ -143,6 +143,13 @@ Als Bibliotheken bzw. Frameworks wurden Node.JS verwendet um darüber mittels de
 - Websockets sind etwa 5 - 7 Mal schneller als das HTTP-Protokoll.
 
 Diese Punkte sollten unserer Idee zu Gute kommen, wenn Bilder mit eventuell hohen Dateigrößen versendet werden. Durch die Geschwindigkeitsvorteile der Websockets dürften wir eine schnellere Übertragung erwarten und insgesamt die Benutzung des Systems schneller und angenehmer machen. Websockets sollten sich aber auch eignen, da eventuell viele Clients gleichzeitig etwas senden könnten und die Websockets die vielen Anfragen gleichzeitig senden können, weil das Protokoll voll-duplex ist.
+
+Quellen:
+
+https://ably.com/topic/websockets-vs-http#:~:text=Unlike%20HTTP%2C%20where%20you%20have,request%2Fresponse%2Dbased%20methods.
+
+https://browsee.io/blog/websocket-vs-http-calls-performance-study/#:~:text=As%20is%20clear%20from%20the,not%20much%20to%20choose%20from.
+
 
 ## Events und die dabei verwendeten Daten
 
