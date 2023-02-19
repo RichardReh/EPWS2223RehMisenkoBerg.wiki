@@ -172,6 +172,98 @@ Das entwickelte System kann auf allen browserfähigen Endgeräten arbeiten. Sola
 # Wichtige Informationen
 ## Entscheidungen
 ## Probleme in der Entwicklung
+
+Anfangs wurde versucht die Kommunikation zwischen den Clients über ,,Peer to Peer" zu ermöglichen. Dadurch hätte man es eventuell schöner darstellen können, wenn jemand zeichnet, dass alle anderen den Zeichnungsvorgang live mitverfolgen können. Leider klappte das nicht und wir mussten stattdessen das Aktualisieren von Informationen zwischen den Clients auf eher asynchroner Weise umsetzen. Wir konnten dies leider auf Grund des Websocket-packages nicht konkret umsetzen, da diese scheinbar (vermutlich) nicht damit kompatibel ist. Wir haben versucht einer Anleitung zu folgen, die den Peer to Peer Code erklärt hat, aber uns ist dann beim Versuch aufgefallen, dass dabei ein anderes Package für die Websockets benutzt wurde. Da wir nun aber schon den gesamten Code schon die Ganze Zeit mit dem von uns verwendeten package geschrieben haben, konnten wir die Idee mit Peer to Peer nicht mehr umsetzen. Ansonsten müssten wir unser gesamtes Projekt komplett neu schreiben, was wiederum viel zu viel Zeit kosten würde und wir nebenbei nicht mal unsere Ziele erreichen könnten. Andere Websocket libaries unterstützen entweder unseren versuchten Ansatz, andere aber wie Websocket.IO haben peer to peer sogar bereits ab Werk mit enthalten. Wir hätten gerne zwar doch gewünscht, dass wir stattdessen lieber alles mit Websocket.IO coden würden, doch dafür war es wie gesagt schon etwas zu spät.
+
+Unser Ansatz es mit Peer to Peer umzusetzen sieht wie folgt aus, es ist ein Ausschnitt aus dem gesamten Code um es auf den Peer To Peer Anteil des Codes zu reduzieren:
+
+    //LOGIK FÜR PEER TO PEER CONNECTION
+    function onPeerData(id, data) {
+    console.log(`data from ${id}`, data);
+}
+
+function connect() {
+    // cleanup peer connections not in peer ids
+    Object.keys(peerConnections).forEach(id => {
+        if (!peerIds.includes(id)) {
+            peerConnections[id].destroy();
+            delete peerConnections[id];
+        }
+    });
+    if (peerIds.length === 1) {
+        initiator = true;
+    }
+    peerIds.forEach(id => {
+        if (id === clientId || peerConnections[id]) {
+            return;
+        }
+
+        let peer = new SimplePeer({
+            initiator: initiator
+        });
+        peer.on('error', console.error);
+        peer.on('signal', data => {
+            ws.send(JSON.stringify({
+                "method" : 'signal',
+                "id" : clientId,
+                "sessionId": sessionId_for_image_send,
+                data
+            }));
+        });
+        peer.on('data', (data) => onPeerData(id, data));
+        peerConnections[id] = peer;
+    });
+}
+
+function signal(id, data) {
+    if (peerConnections[id]) {
+        peerConnections[id].signal(data);
+    }
+}
+
+function broadcast(data) {
+    Object.values(peerConnections).forEach(peer => {
+        peer.send(data);
+    });
+}
+
+function onPeerData(id, data) {
+    drawLine(JSON.parse(data));
+}
+
+
+    // LOGIK FÜR DEN IMAGE UPLOAD
+
+    const image_input = document.querySelector("#image_input");
+    //var uploaded_image = "";
+
+    //image_input.addEventListener("change", function(){
+    //    const reader = new FileReader();
+    //    reader.addEventListener("load", () => {
+    //        uploaded_image = reader.result;
+    //        document.querySelector("#display_image").src = uploaded_image
+
+        var imageLoader = document.getElementById('image_input');
+        imageLoader.addEventListener('change', handleImage, false);
+        var canvas = document.getElementById('imageCanvas');
+        var context = canvas.getContext('2d');
+
+        // DRAW FUNKTION NUR FÜR PEER TO PEER
+        function draw(data) {
+            context.beginPath();
+            context.moveTo(data.lastPoint.x, data.lastPoint.y);
+            context.lineTo(data.x, data.y);
+            context.strokeStyle = data.color;
+            context.lineWidth = Math.pow(data.force || 1, 4) * 2;
+            context.lineCap = 'round';
+            context.stroke();
+        }
+
+-- Asynchronität statt peer to peer
+-- Versetztes Annotieren/Zeichnen auf dem Bildschirm
+-- Bug mit dem Undo für beigetretene Clients nachdem bereits ein Bild hochgeladen wurde
+-- Universelle Größe für alle Bilderauflösungen auf dem Frontend finden.
+
 ## Theoretische Zukunft des Projektes
 
 # Evaluation
