@@ -239,7 +239,7 @@ Insgesamt sollten die Komponenten eine möglichst gute Übersicht über die Funk
 
 # Proof of Concepts
 
-1. Open-Space Sitzung
+## Open-Space Sitzung
 * Beschreibung:
 Eine Sitzung in der sich eine Anzahl an Clients wiederfinden. Darin können Informationen zwischen Clients ausgetauscht werden.
 
@@ -255,7 +255,7 @@ Beigetretene Nutzer sehen nicht direkt den aktuellen Stand.
 * Fallbacks:
 Kein Fallback mögliche, da es eine essentielle Funktion ist.
 
-2. Erstellung einer Open-Space Sitzung
+## Erstellung einer Open-Space Sitzung
 
 * Beschreibung:
 Anwender können eine neue Open-Space Sitzung erstellen, in dem Sie durch einen Knopf einen Code erstellen.
@@ -270,7 +270,7 @@ Der Code für die open-Space Sitzung lässt sich nicht generieren.
 * Fallbacks:
 Erstellung einer alternativen Beitrittsmöglichkeit z.B. mit QR-Code Generierung.
 
-3. Beitritten einer Open-Space Sitzung
+## Beitritten einer Open-Space Sitzung
 
 * Beschreibung:
 Anwender können einem bereits erstellten Raum beitreten.
@@ -285,7 +285,7 @@ Einer vorhandenen Sitzung kann der Anwender nicht beitreten.
 * Fallbacks:
 Da es eine essentielle Funktion ist, kann hierfür kein Fallback erstellt werden.
 
-4. Teilen von Information (Bild / Notizen)
+## Teilen von Information (Bild / Notizen)
 
 * Beschreibung:
 Der Anwender kann eigene Information teilen (Ein Bild hochladen / mit virtuellem Stift auf dem Bild malen)
@@ -302,7 +302,7 @@ Die Anwender können nichts teilen.
 Andere Funktionsart für das Teilen von Information verwenden (Streaming).
 Andere Dateienarten für das Teilen verwenden.	
 
-5. Bestückung von Information anhand von virtuellem Stift 
+## Bestückung von Information anhand von virtuellem Stift 
 
 * Beschreibung:
 Ermöglichen des Beschriften / Zeichnen auf der geteilten Fläche wie mit einem Stift, wobei das gezeichnete an alle Nutzer in der Sitzung synchron mitgeteilt wird.
