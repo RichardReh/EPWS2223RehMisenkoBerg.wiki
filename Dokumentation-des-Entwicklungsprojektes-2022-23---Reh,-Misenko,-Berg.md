@@ -218,7 +218,6 @@ Die Daten, die zwischen den Client(s) und dem Server versendet werden, sind alle
 Das entwickelte System kann auf allen browserfähigen Endgeräten arbeiten. Solange man eine Internetverbindung hat und eine Browser verwenden kann, sollte das System funktionieren. Der Arbeitsbereich des Canvas (Das Bild was man bemalen kann) wurde auch so erstellt, dass es sich an die Größe des Bildschirmes anpasst. Es bestehen ein paar Bugs und Probleme, die mit dem bestücken der Information zu tun haben. Im weiteren Verlauf der Dokumentation werden diese noch einmal aufgegriffen. 
 
 # Frontend und UI des Systems
-## Ziele des Frontends
 
 Das Frontend sollte die Funktionalen Ziele in sofern beachten, dass die Funktionen des Systems möglichst erkennbar und einfach durchzuführen sind. Es sollte nicht von den Hauptaufgaben der Gruppenarbeit ablenken und direkt ersichtlich machen, wie das System zu verwenden ist. Hinzu sollte es dem Benutzer die Kommunikation mit anderen Clients ersichtlich machen, wobei bei uns dabei der Fokus auf dem Austausch der Bilder und Annotationen liegt. Aber auch das Anzeigen der verbundenen Clients ist etwas, das mit dem Benutzer über das Frontend kommuniziert wird. So weiß man, wer in der Sitzung alles teilnimmt, und kann ausschließen, dass jemand nicht in der Sitzung beigetreten ist.
 
@@ -236,16 +235,91 @@ Allgemein ist das Frontend durch mehrere CSS-Dateien organisiert, sodass wir ein
 
 Insgesamt sollten die Komponenten eine möglichst gute Übersicht über die Funktionen und Bedienung des Systems liefern. Sie fokussieren sich auf die kommunikativen Ziele, bei denen vor allem alles Live sichtbar sein muss, aber auch leicht zu verstehen und schnell bedienbar ist. Das Frontend ist auch so ausgelegt, dass es der Gruppe an Nutzern möglich ist schnell zum Hauptbestandteil des Systems zu kommen, da wir das Ganze natürlich Ad-hoc machen wollen.
 
--Simples Design, keine Störenden Elemente, Fokus liegt auf der Informationsübertragung durch Bilder, 
-- späteres überarbeiten des Frontend möglich, Frontend war eher rein Funktional überlegt, proportionen für das Bild in der Mitte mussten passen, Dinge wie Schriften und Farben waren eher die zweiten Gedanken.
-- Komponenten: Sitzungserstellungs- und Beitritts-bar, hochlade-knopf, Liste der beigetretenen Nutzer, Canvas(Hauptbestandteil), Annotationswerkzeug-bar über dem Bild,
-- Das Frontend dient eher der Kommunikation und fokussiert sich auf die Hauptfunktionen.
 
 
 # Proof of Concepts
 
-# Wichtige Informationen
-## Entscheidungen
+1. Open-Space Sitzung
+* Beschreibung:
+Eine Sitzung in der sich eine Anzahl an Clients wiederfinden. Darin können Informationen zwischen Clients ausgetauscht werden.
+
+* Exit-Kriterien:
+
+Open-Space Sitzung finden statt, die Clients sind miteinander verbunden und können sich gegenseitig sehen.
+
+
+* Fail-Kriterien:
+Es gibt keine synchrone Open-Space Sitzung.
+Beigetretene Nutzer sehen nicht direkt den aktuellen Stand.
+
+* Fallbacks:
+Kein Fallback mögliche, da es eine essentielle Funktion ist.
+
+2. Erstellung einer Open-Space Sitzung
+
+* Beschreibung:
+Anwender können eine neue Open-Space Sitzung erstellen, in dem Sie durch einen Knopf einen Code erstellen.
+
+* Exit-Kriterien:
+Eine Open-Space Sitzung und dessen Beitrittscode wurde erstellt.
+
+* Fail-Kriterien:
+Einer Open-Space Sitzung lässt sich nicht erstellt.
+Der Code für die open-Space Sitzung lässt sich nicht generieren.
+
+* Fallbacks:
+Erstellung einer alternativen Beitrittsmöglichkeit z.B. mit QR-Code Generierung.
+
+3. Beitritten einer Open-Space Sitzung
+
+* Beschreibung:
+Anwender können einem bereits erstellten Raum beitreten.
+
+* Exit-Kriterien:
+Anwender treten anhand eines "Codes" / "Links" einem Raum erfolgreich bei.
+Anwender sieht den synchronisierten Stand (die Information) des Raumes nach dem beitreten.
+
+* Fail-Kriterien:
+Einer vorhandenen Sitzung kann der Anwender nicht beitreten.
+
+* Fallbacks:
+Da es eine essentielle Funktion ist, kann hierfür kein Fallback erstellt werden.
+
+4. Teilen von Information (Bild / Notizen)
+
+* Beschreibung:
+Der Anwender kann eigene Information teilen (Ein Bild hochladen / mit virtuellem Stift auf dem Bild malen)
+
+* Exit-Kriterien:
+Alle Anwender können die geteilte Information synchron sehen.
+Jeder Anwender hat die Möglichkeit seine Information zu teilen (Bilder können nicht gleichzeitig geteilt werden)
+
+* Fail-Kriterien:
+Die geteilte Information wird nicht angezeigt oder nicht synchron angezeigt.
+Die Anwender können nichts teilen.
+
+* Fallbacks:
+Andere Funktionsart für das Teilen von Information verwenden (Streaming).
+Andere Dateienarten für das Teilen verwenden.	
+
+5. Bestückung von Information anhand von virtuellem Stift 
+
+* Beschreibung:
+Ermöglichen des Beschriften / Zeichnen auf der geteilten Fläche wie mit einem Stift, wobei das gezeichnete an alle Nutzer in der Sitzung synchron mitgeteilt wird.
+
+* Exit-Kriterien:
+Das zeichnen / Beschriften funktioniert und die daraus entstehende Grafik wird für alle Nutzer synchron dargestellt.
+
+* Fail-Kriterien:
+Die Zeichnungen / Beschriftungen werden nicht übermittelt.
+Die Zeichnungen / Beschriftungen werden zwar übermittelt, werden aber nicht für alle korrekt synchron dargestellt.
+Das Zeichnen / Beschriften funktioniert nicht.
+
+* Fallbacks:
+Stattdessen eine andere Art zum hinzufügen von Information erstellen (Text / Notizen)
+
+
+# Entscheidungen
 
 
 ## Probleme in der Entwicklung
