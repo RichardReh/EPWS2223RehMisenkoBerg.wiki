@@ -1,5 +1,5 @@
 # Einleitung
-Dieses Projekt befasst sich mit Gruppenarbeiten sowie dem kollaborativem Arbeiten in Präsenz. Wie in dem Exposé schon erwähnt wurde, ist das Ziels dieses Projektes eine Software zu erstellen, welche solche Arbeiten erleichtert. 
+Dieses Projekt befasst sich mit Gruppenarbeiten sowie dem kollaborativen Arbeiten in Präsenz. Wie in dem Exposé schon erwähnt wurde, ist das Ziel dieses Projektes eine Software zu erstellen, welche solche Arbeiten erleichtert. 
 
 In der folgenden Dokumentation werden wesentliche Aspekte dieses Projektes erläutert. Darunter fallen architekturelle Informationen über das System sowie Planungen, Konzepte und Modelle. 
 
