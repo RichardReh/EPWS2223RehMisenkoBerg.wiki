@@ -181,7 +181,7 @@ Als Bibliotheken bzw. Frameworks wurden Node.JS verwendet um darüber mittels de
 
 - Websockets sind etwa 5 - 7 Mal schneller als das HTTP-Protokoll.
 
-Diese Punkte sollten unserer Idee zu Gute kommen, wenn Bilder mit eventuell hohen Dateigrößen versendet werden. Durch die Geschwindigkeitsvorteile der Websockets dürften wir eine schnellere Übertragung erwarten und insgesamt die Benutzung des Systems schneller und angenehmer machen. Websockets sollten sich aber auch eignen, da eventuell viele Clients gleichzeitig etwas senden könnten und die Websockets die vielen Anfragen gleichzeitig senden können, weil das Protokoll voll-duplex ist.
+Diese Punkte sollten unserer Idee zu Gute kommen, wenn Bilder mit eventuell hohen Dateigrößen versendet werden. Durch die Geschwindigkeitsvorteile der Websockets dürften wir eine schnellere Übertragung erwarten und insgesamt die Benutzung des Systems schneller und angenehmer machen. Websockets sollten sich aber auch eignen, da eventuell viele Clients gleichzeitig etwas senden könnten und die Websockets die vielen Anfragen gleichzeitig senden können, weil das Protokoll voll-duplex ist. Wir verwenden dieses npm-Package: ,,https://www.npmjs.com/package/websocket" für die Websocket-Kommunikation, weil wir damit bereits aus einem früheren Projekt Erfahrungen gesammelt haben und somit etwas nehmen, das wir schon besser kennen um damit etwas neues bauen.
 
 Quellen:
 
@@ -227,7 +227,6 @@ Das entwickelte System kann auf allen browserfähigen Endgeräten arbeiten. Sola
 # Wichtige Informationen
 ## Entscheidungen
 
-Wir verwenden dieses npm-Package: ,,https://www.npmjs.com/package/websocket" für die Websocket-Kommunikation, weil wir damit bereits aus einem früheren Projekt Erfahrungen gesammelt haben und somit etwas nehmen, das wir schon besser kennen um damit etwas neues bauen.
 
 ## Probleme in der Entwicklung
 
