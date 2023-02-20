@@ -219,7 +219,27 @@ Das entwickelte System kann auf allen browserfähigen Endgeräten arbeiten. Sola
 
 # Frontend und UI des Systems
 ## Ziele des Frontends
-## Komponente
+
+Das Frontend sollte die Funktionalen Ziele in sofern beachten, dass die Funktionen des Systems möglichst erkennbar und einfach durchzuführen sind. Es sollte nicht von den Hauptaufgaben der Gruppenarbeit ablenken und direkt ersichtlich machen, wie das System zu verwenden ist. Hinzu sollte es dem Benutzer die Kommunikation mit anderen Clients ersichtlich machen, wobei bei uns dabei der Fokus auf dem Austausch der Bilder und Annotationen liegt. Aber auch das Anzeigen der verbundenen Clients ist etwas, das mit dem Benutzer über das Frontend kommuniziert wird. So weiß man, wer in der Sitzung alles teilnimmt, und kann ausschließen, dass jemand nicht in der Sitzung beigetreten ist.
+
+Das Frontend wurde daher auch eher simpler gehalten, um eben die Übersichtlichkeit und den Fokus auf die Hauptfunktion (dem, Bilderaustausch in der Live-Sitzung) zu wahren. Es wurde weniger auf eine konkrete Schriftart oder Farbe geachtet außer, dass diese nicht zu auffällig wirken sollten. Es geht, wie schon gesagt eher um ein funktionales Frontend, damit die Kommunikation zwischen den Clients über den Server ermöglicht wird. Dabei haben wir zum Beispiel dafür gesorgt, dass das Bildfenster mit der Leiste für das Annotieren erst erscheint, wenn man einer Sitzung beigetreten ist. Viel mehr ging es aber eher um die Proportionen auf dem Frontend. Der Hauptbestandteil, das hochgeladene Bild soll in der Mitte des Frontends erscheinen. Dabei sollte die Proportion des Bildes auf allen Geräten gleich gut aussehen, wenn es auch auf mobilen Endgeräten wie Tablets genau so gut aussehen soll. Dabei haben wir zum einen natürlich mit Media-Queries gesorgt, damit auf unterschiedlichen Größen das Frontend sich anpasst und dabei vor allem das Bild gleich gut erkennbar bleibt, aber wir mussten auch allgemein überlegen, wie man das Bild unabhängig von der Auflösung des Bildes immer auf jedem Gerät gut darstellen könnte (Dazu im Problemteil des Wikis mehr).
+
+Allgemein ist das Frontend durch mehrere CSS-Dateien organisiert, sodass wir eine Datei für Variablen, eine als Reset- eine als die Base und noch eine für das gliedern der Komponenten nutzen. Die Komponenten bilden die Struktur des Frontends wie folgt:
+
+- Die Bar an der oberen Bildschirmseite bietet die Funktionen für das Erstellen und Beitreten einer Sitzung durch entsprechende Eingabefelder und Knöpfe zum auslösen dieser Funktionen. Dazu folgt in derselben Bar unser Logo und ein Knopf zum Hochladen. Diese 3 Dinge (Sitzungsfunktionen, Logo und Upload-button) wurden auseinander gehalten, indem diese Bar als Flexbox dargestllt wird, mit einer Eigenschaft die die 3 Bestandteile dieser Bar im gleichen Abstand auseinanderhält. Die Sitzungsfunktionen bilden ebenfalls eine Flexbox, damit diese als ein Bestandteil in der Bar auseinandergehalten werden können.
+
+- Das Hochgeladene Bild ist auf einem Canvas in der Mitte des Bildschirms. Es wird immer auf eine Breite von 60% der Bildschirmbreite erzwungen, sodass wir immer auf jedem Gerät dieselbe Proportion für das Bild haben, und kein Bildschirm durch ein zu große Darstellung des Bildes benachteiligt werden sollte.
+
+- Über dem Canvas befindet sich eine Leiste mit den Einstellungen des Annotationswerkzeuges, wobei es sich auch nach der Breite des Canvas-Elements richtet. Das heißt, es sollte auch immer bei 60% der Bildschirmbreite liegen. Dies ist ebenfalls eine Flexbox, wobei die einzelnen zusammengehörigen funktionalen Bestandteile nochmal in einzelne Flexboxen unterteilt werden, um sie in vernünftigen Abständen voneinander zu halten.
+
+- Die Darstellung der Namen wird durch eine absolute Position gehandhabt, wobei die Liste der Namen sich (je mehr Nutzer es gibt) nach unten erweitert. Sollte es zu viele Nutzer gleichzeitig geben, lässt sich diese Liste scrollen, um alle Namen trotzdem sehen zu können.
+
+Insgesamt sollten die Komponenten eine möglichst gute Übersicht über die Funktionen und Bedienung des Systems liefern. Sie fokussieren sich auf die kommunikativen Ziele, bei denen vor allem alles Live sichtbar sein muss, aber auch leicht zu verstehen und schnell bedienbar ist. Das Frontend ist auch so ausgelegt, dass es der Gruppe an Nutzern möglich ist schnell zum Hauptbestandteil des Systems zu kommen, da wir das Ganze natürlich Ad-hoc machen wollen.
+
+-Simples Design, keine Störenden Elemente, Fokus liegt auf der Informationsübertragung durch Bilder, 
+- späteres überarbeiten des Frontend möglich, Frontend war eher rein Funktional überlegt, proportionen für das Bild in der Mitte mussten passen, Dinge wie Schriften und Farben waren eher die zweiten Gedanken.
+- Komponenten: Sitzungserstellungs- und Beitritts-bar, hochlade-knopf, Liste der beigetretenen Nutzer, Canvas(Hauptbestandteil), Annotationswerkzeug-bar über dem Bild,
+- Das Frontend dient eher der Kommunikation und fokussiert sich auf die Hauptfunktionen.
 
 
 # Proof of Concepts
