@@ -319,10 +319,10 @@ Das Zeichnen / Beschriften funktioniert nicht.
 Stattdessen eine andere Art zum hinzufügen von Information erstellen (Text / Notizen)
 
 
-# Entscheidungen
 
 
-## Probleme in der Entwicklung
+
+# Probleme in der Entwicklung
 
 Anfangs wurde versucht die Kommunikation zwischen den Clients über ,,Peer to Peer" zu ermöglichen. Dadurch hätte man es eventuell schöner darstellen können, wenn jemand zeichnet, dass alle anderen den Zeichnungsvorgang live mitverfolgen können. Leider klappte das nicht und wir mussten stattdessen das Aktualisieren von Informationen zwischen den Clients auf eher asynchroner Weise umsetzen. Wir konnten dies leider auf Grund des Websocket-packages nicht konkret umsetzen, da diese scheinbar (vermutlich) nicht damit kompatibel ist. Wir haben versucht einer Anleitung zu folgen, die den Peer to Peer Code erklärt hat, aber uns ist dann beim Versuch aufgefallen, dass dabei ein anderes Package für die Websockets benutzt wurde. Da wir nun aber schon den gesamten Code schon die Ganze Zeit mit dem von uns verwendeten package geschrieben haben, konnten wir die Idee mit Peer to Peer nicht mehr umsetzen. Ansonsten müssten wir unser gesamtes Projekt komplett neu schreiben, was wiederum viel zu viel Zeit kosten würde und wir nebenbei nicht mal unsere Ziele erreichen könnten. Andere Websocket libaries unterstützen entweder unseren versuchten Ansatz, andere aber wie Websocket.IO haben peer to peer sogar bereits ab Werk mit enthalten.
 
@@ -419,7 +419,7 @@ Es gibt noch einen unbehobenen Bug, der damit zu tun hat, dass ein spät beigetr
 
 Es musste eine Lösung dafür gefunden werden um ein Bild vernünftig anzeigen zu lassen, ohne dass es dabei entweder zu klein ist oder die Gesamtbreite des Bildschirmes einnimmt oder je nach Bild sogar darüber hinaus geht. Anfangs war es so, dass das Bild einfach in der Originalgröße auf das Front end eingefügt wird und dabei zu größer ist als dass es schön aussieht. Man musste also eine gute Größe finden, in der sich Bilder dynamisch anpassen und nie über eine fest gegebene Breite hinausgehen, aber dabei trotzdem gleichzeitig groß genug bleiben um Details darauf zu erkennen und daran arbeiten zu können. Ein Bild wird auf ein HTML-Canvas gezeichnet. Dieses Canvas muss also genauer betrachtet werden, wie es ein Bild nicht so anzeigt, als ob es einfach auf das Front end roh draufgeworden wurde. Mit eine CSS-Eigenschaft wurde es auf 60% der Bildschirmbreite erzwungen, sodass unabhängig vom Bild immer dieselbe Breite verwendet wird. Dies gilt aber nicht für die Höhe. Denn wenn man beispielsweise ein Bild im Hochkant-Format hat, wird ein solches Bild dann auch auf 60% der Bildschirmbreite erzwungen aber kann in der Höhe beliebig groß werden. Die Bilder sehen nicht gestreckt oder schlecht skaliert aus, haben keinen Overflow und werden alle auf eine Art ,,Universalgröße" in der Breite gebracht. Das Ergebnis ist (aus unserer Sicht) eigentlich gut genug, um darauf theoretisch eine kollaborative Arbeit auszuführen, und alle Teilnehmer in der Sitzung sehen das Bild gleichermaßen gut.
 
-## Theoretische Zukunft des Projektes
+# Theoretische Zukunft des Projektes
 
 Wenn man das Projekt noch weiter entwickeln würde, könnte man noch mehr Funktionen zum Annotieren von Bildern hinzufügen, und sogar darüber hinaus sich nicht nur auf Bilder beschränken, sondern auch weitere Formate unterstützen wie zum Beispiel Word Dokumente oder PDF´s. Aber Grundlegend würde man als nächstes mehr Funktionen hinzufügen, die das Canvas manipulieren können. Eventuell könnte man richtige "Textwörter" schreiben, die dann direkt auf dem Canvas als Bildinformation formatiert sind, so wie das Bild im Moment auf dem Canvas gezeichnet wird. Dann könnte man weiter überlegen, ob man dem Bild weitere Darstellungsmöglichkeiten geben könnte, (zum Beispiel Seitwärts drehen oder rein- und rauszoomen). Dazu wäre es auch gut, wenn man noch die Undo-Funktion verbessern könnte, und einen anderen Algorithmus dafür finden könnte damit jeder Nutzer nur seine Schritte entfernen könnte. Der Beitritt in eine Sitzung könnte dann auch relativ schnell durch ein QR-Code verbessern. Es wäre für Mobile Endgeräte von Vorteil über einen QR-Code schnell und einfach beizutreten, da diese meistens sowieso über eine Kamera verfügen und daher der Beitritt noch entspannter gestaltet werden könnte.
 
